@@ -4,7 +4,7 @@
 <h3 align="center">Full-Stack Developer | AI Integration & Workflow Automation | Computer Science Graduate</h3>
 
 <p align="center">
-I am a Computer Science Engineering graduate from Uttaranchal University with a passion for full-stack development, artificial intelligence, and workflow automation. I enjoy building practical and scalable web applications using React.js, Node.js, Express.js, and MongoDB, while integrating AI capabilities using Google Gemini API and n8n. With a strong foundation in data structures, algorithms, and problem-solving, complemented by leadership and communication skills, I am eager to contribute to meaningful projects and continuously grow as a software developer.
+I am a Computer Science Engineering graduate from Uttaranchal University with a passion for full-stack development, artificial intelligence, and workflow automation. I enjoy building practical and scalable web applications using React.js, Node.js, Express.js, and MongoDB, along with integrating AI capabilities using Google Gemini API and n8n. With a strong foundation in data structures, algorithms, and problem-solving, complemented by leadership and communication skills, I am eager to contribute to meaningful projects and continuously grow as a software developer.
 </p>
 
 <p align="left">
@@ -15,20 +15,10 @@ I am a Computer Science Engineering graduate from Uttaranchal University with a 
 
 - 🎓 Computer Science Engineering Graduate | CGPA: 8.6
 - 💻 Full-Stack Development using the MERN Stack
-- 🤖 Interested in AI Integration and Workflow Automation
-- 🧠 Strong foundation in Data Structures, Algorithms, OOP and DBMS
-- 🌱 Continuously exploring new technologies and building practical solutions
+- 🤖 AI Integration & Workflow Automation
+- 🧠 Data Structures, Algorithms, OOP and DBMS
+- 🌱 Continuously learning and exploring new technologies
 - 📫 Reach me at **abhishekbisht010@gmail.com**
-
-## 🚀 Featured Projects
-
-- **AI Resume Screening System** — AI-powered recruitment automation using n8n and Google Gemini, featuring candidate evaluation, suitability scoring, conditional classification and automated email notifications.
-
-- **AI Code Reviewer** — Full-stack application that provides AI-powered code reviews, bug detection, explanations and optimization suggestions.
-
-- **Employee Management System** — React-based application featuring separate admin and employee dashboards, task management and persistent state management.
-
-- **LeetLight** — Chrome extension that provides AI-generated hints, problem-solving strategies and algorithmic guidance for LeetCode problems.
 
 ## 🛠️ Languages and Tools
 
@@ -61,7 +51,7 @@ I am a Computer Science Engineering graduate from Uttaranchal University with a 
 <h4>Development Tools</h4>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite" />
 </p>
 
 ## 🌐 Connect with Me
