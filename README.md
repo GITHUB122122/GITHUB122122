@@ -57,10 +57,10 @@ I am a Computer Science Engineering graduate from Uttaranchal University with a 
 ## 🌐 Connect with Me
 
 <p align="left">
-  <a href="YOUR_LINKEDIN_URL" target="_blank">
+  <a href="(https://www.linkedin.com/in/abhishekbt00/)" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="YOUR_NEW_PORTFOLIO_URL" target="_blank">
+  <a href="(https://abhishekbisht-portfolio.netlify.app/)" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=netlify&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/Abhishekbisht01010" target="_blank">
